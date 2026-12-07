@@ -206,9 +206,13 @@ https://aws.amazon.com/bedrock/pricing/
 - 2-2 ③ 切り替えの報告と、自分の判断：
 - 2-2 AI の誤り・ルールに反した動き、自分で行った 2-1 との違い：
 
+
 ## 片付け
 
-- 片付けの状況：後で行う（残りの課題終了後を予定）
+- 片付けの状況：済
 - `terraform destroy` の最後の行：
+  Destroy complete! Resources: 36 destroyed.
 - state 用のバケットの削除：
+  バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。
 
+AWSマネジメントコンソールにて、S3、CloudFront、Lambda、API Gateway、Cognito、CloudWatchの残存リソースが0件であることを確認した。
